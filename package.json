@@ -17,7 +17,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^25.6.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   },
